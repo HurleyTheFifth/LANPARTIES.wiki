@@ -23,3 +23,4 @@
 
 ## Utilisation du serveur
 ### Configuration de la partie
+Pour lancer une partie avec des bots utilisez le mode coop
