@@ -14,7 +14,11 @@
 * Tapez `FOV 106` puis tapez sur entrée.
 
 
-## REJOINDRE UNE PARTIE
+## Rejoindre une partie
 qzdqz
 dqzdqzdqzd
-Zdcqzdqzdqzdq
+Zdcqzdqzdqzdq*
+
+## Résolution de bugs
+
+
