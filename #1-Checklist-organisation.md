@@ -1,16 +1,17 @@
 # Welcome to the LANPARTIES wiki!
 
 ## Logistique
-### Technique
+### Hardware
 * Long cables éternets
 * Multiprise
 * Rallonges électriques
 * Switch 16 ports
 * Scotch gris x2 rouleaux
 
-### Gaming
+### Software
+* Inviter les lanpartistes sur le serveur discord
 * Préparer les installations de jeu
-* déposer sur des clés USB
+* Déposer sur des clés USB
 * Préparer les procédures d'installation
 
 ### Calendrier de présence
@@ -22,9 +23,43 @@
 ### Liste de courses
 
 #### Petit déjeuner
+* Fruits
+* Café
+* Thé
+* Tranches de pain de mie
+* Pâte à tartiner x1
+* Confiture x1
+* Jus de fruit
+
 #### Déjeuner
+* De quoi faire des sandwichs
+
+
 #### Apéritif
+* Chips
+* Houmous
+* Tapenade
+* Olives
+* 
+*
+*
+*
+
 #### Diner
+* Spaguetti Barrilla 2kg
+* Sauces
+* Knacki
+* Lardon
+* Gruyere rapé
+* Huile d'olive
+
+
+#### Boissons
+* Coca
+* Bières en fut x2
+* Cubi de vin rouge x1
+
+
 #### Divers
 * PQ
 * Sac poubelles
