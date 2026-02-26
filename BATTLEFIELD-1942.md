@@ -1,16 +1,25 @@
-qsdq
-qsd
-qsd
-qs
-dq
-sd
-qs
-dq
+## Installation
+1. Installer le jeu
+1. Installer le patch
+ 
+
+## Configuration graphique
+### Configuration de la résolution
 
 
-qsd
-q
-sdq
-sd
-q
-sdqsd
+
+## Rejoindre une partie
+
+
+## Résolution de bugs
+
+
+
+## Installation du serveur
+1. Installer le jeu
+1. Installer le patch
+
+
+
+## Utilisation du serveur
+### Configuration de la partie
