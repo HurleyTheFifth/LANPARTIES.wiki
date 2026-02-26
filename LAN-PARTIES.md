@@ -1,4 +1,4 @@
-# ### Welcome to the LANPARTIES wiki!
+# Welcome to the LANPARTIES wiki!
 sdfsdfsdfsdfsdfs
 dfsdfs
 dsfsf
