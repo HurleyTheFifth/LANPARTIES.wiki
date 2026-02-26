@@ -35,7 +35,7 @@ Une checklist individuelle pour être prêt le jour J.
 * Serviette de bain
 * Médicaments
 
-###Linge
+### Linge
 * Sous vètements
 * Tshirt
 * Pantalon
