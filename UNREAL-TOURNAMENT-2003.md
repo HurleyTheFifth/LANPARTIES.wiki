@@ -1,9 +1,9 @@
-## INSTALLATION
+# INSTALLATION
 > qsdqsdqv
 
 
 
-## CONFIGURATION GRAPHIQUE
+# CONFIGURATION GRAPHIQUE
 * Une fois dans la partie
 * Appuyez sur la touche TAB
 * Tapez `SETRES 1920x1080` puis tapez sur entrée
@@ -11,7 +11,7 @@
 * Tapez `FOV 106` puis tapez sur entrée.
 
 
-## REJOINDRE UNE PARTIE
+# REJOINDRE UNE PARTIE
 qzdqz
 dqzdqzdqzd
 Zdcqzdqzdqzdq
