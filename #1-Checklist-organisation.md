@@ -13,7 +13,7 @@
 * déposer sur des clés USB
 * Préparer les procédures d'installation
 
-### Calendrier de présente
+### Calendrier de présence
 * Préparer un fichier excel pour savoir qui sera là à quel moment pour prévoir l'alimentaire et les places dodo.
 
 ### Nuits
