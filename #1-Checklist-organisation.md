@@ -30,28 +30,40 @@
 * Pâte à tartiner x1
 * Confiture x1
 * Jus de fruit
+* Pain
+* Beurre
 
 #### Déjeuner
-* De quoi faire des sandwichs
-
+* Pain de mie complet
+* Fromages
+* Tranches de jambon (+veggie)
+* Salade
 
 #### Apéritif
 * Chips
 * Houmous
 * Tapenade
-* Olives
-* 
-*
-*
-*
+* Olives vertes
+* Cacahuètes
+* Saucisson
+* Bonbons
 
 #### Diner
-* Spaguetti Barrilla 2kg
-* Sauces
+* Spaghetti Barilla 2kg
+* Sauces tomate
+* Sauce pesto
 * Knacki
 * Lardon
 * Gruyere rapé
 * Huile d'olive
+* Pizzas
+* Olives noires
+* Yahourts au fruits
+* Champignons de paris
+* Pois chiches
+* Haricots verts
+* Oeufs
+
 
 
 #### Boissons
@@ -65,3 +77,4 @@
 * Sac poubelles
 * Eponges
 * Papier essuie tout
+* Mouchoirs
