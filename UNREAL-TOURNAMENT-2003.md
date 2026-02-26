@@ -3,13 +3,13 @@
 
 
 
-## CONFIGURATION GRAPHIQUE
-### CONFIGURER LA RESOLUTION
+## Configuration graphique
+### Configuration de la résolution
 * Une fois dans la partie
 * Appuyez sur la touche TAB
 * Tapez `SETRES 1920x1080` puis tapez sur entrée
 
-### CONFIGURER LE CHAMPS DE VUE
+### Configuration du champ de vue
 * Appuyez de nouveau sur la touche TAB
 * Tapez `FOV 106` puis tapez sur entrée.
 
