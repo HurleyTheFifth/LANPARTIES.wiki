@@ -8,6 +8,14 @@
 * Switch 16 ports
 * Scotch gris x2 rouleaux
 
+### Gaming
+* Préparer les installations de jeu
+* déposer sur des clés USB
+* Préparer les procédures d'installation
+
+### Calendrier de présente
+* Préparer un fichier excel pour savoir qui sera là à quel moment pour prévoir l'alimentaire et les places dodo.
+
 ### Nuits
 * Combien de lits disponibles
 
