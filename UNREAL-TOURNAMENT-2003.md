@@ -1,5 +1,4 @@
 ## INSTALLATION
-
 qsdqsdqv 
 qsd qsd q
 qsd qs
@@ -10,7 +9,6 @@ qsd qs
 
 
 ## CONFIGURATION
-
 qsdqsdqv 
 qsd qsd q
 qsd qs
@@ -20,7 +18,6 @@ qsd qs
 
 
 ## REJOINDRE UNE PARTIE
-
 qzdqz
 dqzdqzdqzd
 Zdcqzdqzdqzdq
