@@ -23,6 +23,13 @@ Une checklist individuelle pour être prêt le jour J.
 * Espace disque disponible
 * Un bureau pas trop en bordel pour dépanner facilement
 
+### Confort
+* Petit coussin confort pour le cul
+* Gourde
+* Pantoufles
+* Téléphone
+* Chargeur téléphone
+
 ### Nuits
 * Duvets
 * Oreillers
@@ -40,6 +47,5 @@ Une checklist individuelle pour être prêt le jour J.
 * Tshirt
 * Pantalon
 * Pull
-* Pantouffles
-
+* Maillot (si jacuzzi OK)
 
