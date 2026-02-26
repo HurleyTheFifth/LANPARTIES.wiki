@@ -13,12 +13,13 @@
 * Appuyez de nouveau sur la touche TAB
 * Tapez `FOV 106` puis tapez sur entrée.
 
-
 ## Rejoindre une partie
 qzdqz
 dqzdqzdqzd
 Zdcqzdqzdqzdq*
 
 ## Résolution de bugs
-
+dffsgh
+ghf
+sfdhg
 
