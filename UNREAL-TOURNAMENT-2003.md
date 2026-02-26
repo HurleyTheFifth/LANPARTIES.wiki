@@ -1,8 +1,6 @@
 ## Installation
 > qsdqsdqv
 
-
-
 ## Configuration graphique
 ### Configuration de la résolution
 * Une fois dans la partie
@@ -14,9 +12,9 @@
 * Tapez `FOV 106` puis tapez sur entrée.
 
 ## Rejoindre une partie
-qzdqz
-dqzdqzdqzd
-Zdcqzdqzdqzdq*
+1. qzdqz
+1. dqzdqzdqzd
+1. Zdcqzdqzdqzdq
 
 ## Résolution de bugs
 dffsgh
